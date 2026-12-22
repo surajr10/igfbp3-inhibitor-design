@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Downloaded inputs are not committed; scripts/ rebuilds them.
+data/*
+!data/.gitkeep
+
+# Secrets
+.env
+
+# macOS
+.DS_Store
